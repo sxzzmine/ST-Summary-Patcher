@@ -1,0 +1,12 @@
+{
+  "display_name": "Summary Patcher / 摘要补全",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "weikangfu + GPT-5.5",
+  "version": "0.1.0",
+  "homePage": "https://github.com/sxzzmine/ST-Summary-Patcher",
+  "auto_update": true
+}
